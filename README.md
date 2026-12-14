@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0268-missing-number) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sarthakpahuja-28/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -420,4 +422,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/sarthakpahuja-28/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
